@@ -6,7 +6,7 @@ Kort logg över vad jag har gjort, vad som strulade och vad som är nästa steg.
 
 **2026-12-11**
 
-- Gjort: skapade repot och mappstrukturen. Laddade ner Wazuh OVA 4.14.11, Ubuntu Server 26.04 och Windows 11.
+- Gjort: skapade repot och mappstrukturen. Laddade ner Wazuh OVA 4.14.11 och Ubuntu Server 26.04.
 - Gjort: importerade Wazuh i VMware, bytte nätverket från Bridged till NAT och startade servern. Panelen nås på https://192.168.83.130.
 - Gjort: bytte de förinställda lösenorden för panelen (admin) och för maskinen (wazuh-user), eftersom alla som laddar ner OVA-filen får samma lösenord.
 - Strul: VMware-fönstret hade amerikansk tangentbordslayout och gick inte att klistra in i. Löste det genom att ansluta med SSH från Windows i stället.
