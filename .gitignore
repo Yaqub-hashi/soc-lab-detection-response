@@ -1,0 +1,15 @@
+# Stora filer från virtuella maskiner
+*.ova
+*.iso
+*.vmdk
+*.vmx
+*.vmsd
+*.vmxf
+*.nvram
+*.vmem
+
+# Hemligheter
+.env
+*.key
+*.pem
+secrets/
