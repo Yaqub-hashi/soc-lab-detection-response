@@ -12,7 +12,9 @@ Kort logg över vad jag har gjort, vad som strulade och vad som är nästa steg.
 - Strul: Windows-maskinen hamnade först i bootmenyn i stället för att starta från installationsskivan. Valde CD-enheten manuellt.
 - Strul: installationsskivan för Windows satt kvar i den virtuella DVD-spelaren, så VMware Tools gick inte att montera. Kopplade ur den under VM > Settings.
 - Strul: klienten nådde Wazuh-servern men inte internet, och agenten gick inte att ladda ner. Felet var att VMwares NAT-tjänst på värddatorn hade slutat fungera. Löste det genom att starta om VMware NAT Service i services.msc.
-- Nästa steg: installera Sysmon på klienten och låta Wazuh-agenten läsa Sysmon-loggarna.
+- Gjort: installerade Sysmon på klienten med SwiftOnSecurity:s inställningsfil, och lade till Sysmon-kanalen i agent.conf för gruppen default. Efter en omstart av agenten kom 116 Sysmon-händelser in i Wazuh inom några minuter, bland annat regel 92307 (ny tjänst skapad i registret) när Sysmon själv installerades.
+- Strul: VMware frös när Wazuh-servern och Windows-klienten körde samtidigt. Troligen för lite ledigt minne med 16 GB i datorn. Stängde andra program och startade om VMware.
+- Nästa steg: installera Ubuntu Server med Wazuh-agent, och sedan börja med scenarierna.
 
 ## Vecka 50
 
