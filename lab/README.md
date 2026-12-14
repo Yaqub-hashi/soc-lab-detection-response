@@ -11,7 +11,7 @@ Alla maskiner ligger på VMwares NAT-nät (192.168.83.0/24). De har internet fö
 | Maskin | Operativsystem | CPU | RAM | Disk | IP | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | wazuh-server | Amazon Linux 2023 (Wazuh OVA 4.14.11) | 4 | 8 GB | 50 GB | 192.168.83.130 | Klar |
-| Windows 11-klient | Windows 11 | | | | | Ej påbörjad |
+| win11-klient | Windows 11 Pro | 2 | 4 GB | 64 GB | 192.168.83.131 | Wazuh-agent installerad |
 | Linux-server | Ubuntu Server 26.04 | | | | | Ej påbörjad |
 | Kali | Kali Linux 2026.2 | | | | | Finns sedan tidigare |
 
@@ -23,3 +23,10 @@ Alla maskiner ligger på VMwares NAT-nät (192.168.83.0/24). De har internet fö
 4. Panelen nås på https://192.168.83.130. Jag ansluter till servern med SSH från Windows.
 
 Lösenord sparas inte i repot.
+
+## Windows 11-klienten
+
+1. Skapade maskinen i VMware (Typical) från Windows 11-ISO:n. TPM kräver att vissa filer krypteras, så jag valde det minsta alternativet.
+2. Installerade Windows 11 Pro utan produktnyckel och skapade ett lokalt konto (anna) med `start ms-cxh:localonly` (Shift + F10 under installationen).
+3. Installerade VMware Tools.
+4. Installerade Wazuh-agenten med kommandot från panelen (Deploy new agent) i PowerShell som administratör, och startade den med `NET START Wazuh`.
