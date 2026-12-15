@@ -25,7 +25,7 @@ Allt körs i VMware Workstation Pro i ett isolerat virtuellt nät.
 
 ## Mappar
 
-- `docs/` veckologg och projektplan
+- `docs/` veckologg och projektplan (`projektplan.pdf`)
 - `lab/` hur miljön är uppsatt
 - `configs/` konfigurationer för Wazuh och Sysmon
 - `scenarios/` hur varje angrepp körs
