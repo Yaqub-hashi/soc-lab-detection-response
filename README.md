@@ -36,7 +36,7 @@ Allt körs i VMware Workstation Pro i ett isolerat virtuellt nät.
 ## Status
 
 - [x] Repot skapat
-- [ ] Labbmiljön uppsatt
+- [x] Labbmiljön uppsatt (Wazuh-server, Windows-klient och Ubuntu-server)
 - [ ] Scenarier körda, omgång 1
 - [ ] Förbättringar gjorda, omgång 2
 - [ ] Incidentrutin klar

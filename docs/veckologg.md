@@ -2,6 +2,18 @@
 
 Kort logg över vad jag har gjort, vad som strulade och vad som är nästa steg. Nyast överst.
 
+## Vecka 52
+
+**2026-12-15 och 2026-12-22**
+
+- Gjort: lade till projektplanen i `docs/projektplan.pdf`.
+- Gjort: installerade Ubuntu Server 26.04.1 (ubuntu-server) med 2 GB RAM, 1 CPU och 20 GB disk. Kryssade i OpenSSH server under installationen, eftersom SSH är målet i scenariot med lösenordsgissning. Användaren heter itadmin.
+- Gjort: installerade Wazuh-agenten på ubuntu-server. Den syns som active i panelen.
+- Strul: maskinen fick först IP-adressen 10.10.10.2. Nätverkskortet var kopplat till ett annat virtuellt nät. Bytte till NAT och startade om, och fick då 192.168.83.133.
+- Strul: klockan på servern visade augusti innan nätverket fungerade. När maskinen fick internet synkade den sig själv (timedatectl visar System clock synchronized: yes). Servrarna går på UTC, och panelen visar tiden enligt datorn jag tittar från.
+- Iakttagelse: vid första SSH-anslutningen jämförde jag fingeravtrycket för serverns nyckel med det som visades på skärmen vid första starten. De var lika, så jag visste att jag anslöt till rätt maskin.
+- Nästa steg: kolla att Kali ligger i samma NAT-nät, och sedan köra scenarierna med standardinställningar (omgång 1).
+
 ## Vecka 51
 
 **2026-12-14**

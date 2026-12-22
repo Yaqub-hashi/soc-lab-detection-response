@@ -12,7 +12,7 @@ Alla maskiner ligger på VMwares NAT-nät (192.168.83.0/24). De har internet fö
 | --- | --- | --- | --- | --- | --- | --- |
 | wazuh-server | Amazon Linux 2023 (Wazuh OVA 4.14.11) | 4 | 8 GB | 50 GB | 192.168.83.130 | Klar |
 | win11-klient | Windows 11 Pro | 2 | 4 GB | 64 GB | 192.168.83.131 | Wazuh-agent och Sysmon installerade |
-| Linux-server | Ubuntu Server 26.04 | | | | | Ej påbörjad |
+| ubuntu-server | Ubuntu Server 26.04.1 LTS | 1 | 2 GB | 20 GB | 192.168.83.133 | Wazuh-agent installerad |
 | Kali | Kali Linux 2026.2 | | | | | Finns sedan tidigare |
 
 ## Wazuh-servern
@@ -34,3 +34,12 @@ Lösenord sparas inte i repot.
 6. Kontrollerade i Threat Hunting > Events med sökningen `data.win.system.channel:Microsoft-Windows-Sysmon/Operational`.
 
 Om VMwares NAT slutar fungera (maskinerna når varandra men inte internet) hjälper det att starta om tjänsten VMware NAT Service i services.msc på värddatorn.
+
+## Ubuntu-servern
+
+1. Skapade maskinen i VMware med "I will install the operating system later" och kopplade ISO-filen manuellt, för att slippa VMwares automatiska installation.
+2. Installerade Ubuntu Server med svensk tangentbordslayout, hela disken och OpenSSH server. Användaren heter itadmin.
+3. Bytte nätverkskortet till NAT (det låg först på ett annat virtuellt nät).
+4. Installerade Wazuh-agenten med kommandot från panelen (Linux, DEB amd64) och startade den med `systemctl daemon-reload`, `enable` och `start`.
+
+Servrarna går på UTC.
