@@ -2,6 +2,16 @@
 
 Kort logg över vad jag har gjort, vad som strulade och vad som är nästa steg. Nyast överst.
 
+## Vecka 52, forts.
+
+**2026-12-27**
+
+- Gjort: packade upp en ny Kali från .7z-filen, eftersom jag hade glömt lösenordet till den gamla. Den första maskinen jag startade, "kali linux nya", var tom och försökte starta från nätverket. Kali fick 192.168.83.128 på NAT-nätet.
+- Gjort: körde scenariot med nätverksskanning (omgång 1). Inga larm i Wazuh, och ingenting i SSH-loggen på servern. Se `results/omgang1.md`.
+- Iakttagelse: mina egna felskrivna lösenord vid SSH-inloggningen gav larm, bland annat regel 2502 på nivå 10.
+- Iakttagelse: dashboarden för det senaste dygnet visar ett larm för MITRE T1562.001 (Disable or Modify Tools). Ska kolla vilken maskin det kommer från.
+- Nästa steg: scenariot med lösenordsgissning mot SSH.
+
 ## Vecka 52
 
 **2026-12-15 och 2026-12-22**
