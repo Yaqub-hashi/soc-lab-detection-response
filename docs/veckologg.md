@@ -4,6 +4,12 @@ Kort logg över vad jag har gjort, vad som strulade och vad som är nästa steg.
 
 ## Vecka 52, forts.
 
+**2026-12-28**
+
+- Gjort: stängde av NordVPN innan labbet, eftersom en VPN på värddatorn kan störa VMwares NAT-nät. Både labbnätet och internet fungerade.
+- Gjort: körde scenariot med lösenordsgissning mot SSH (omgång 1), med ungefär tio felaktiga lösenord för hand från Kali. Wazuh larmade på varje försök och gav regel 5763 (brute force) på nivå 10. Se `results/omgang1.md`.
+- Nästa steg: phishing-scenariot mot Windows-klienten, och sedan förbättringarna i omgång 2.
+
 **2026-12-27**
 
 - Gjort: packade upp en ny Kali från .7z-filen, eftersom jag hade glömt lösenordet till den gamla. Den första maskinen jag startade, "kali linux nya", var tom och försökte starta från nätverket. Kali fick 192.168.83.128 på NAT-nätet.
